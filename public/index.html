@@ -29,6 +29,26 @@
   </header>
 
   <main>
+    <form action="/submit" method="POST">
+      <!--normal field visible to humans-->
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required/>
+    </form>
+
+    <!--Honeypot field hidden from humans-->
+    <div class="hp__field" aria-hidden="true">
+      <label for="website">Websites</label>
+      <input 
+      type="text"
+      id="website"
+      name="website"
+      tabindex="-1"
+      autocomplete="off"
+      />
+    </div>
+
+    <button type="submit">Send</button>
+
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
