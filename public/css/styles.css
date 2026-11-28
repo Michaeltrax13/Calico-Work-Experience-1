@@ -746,6 +746,38 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 980px) {
+  .hero-inner {
+    display: block;
+  }
+  .hero-actions {
+    margin-bottom: 32px;
+  }
+
+  .hero-media {
+    width: 100%;
+  }
+
+  .site-header--home .container {
+    flex-wrap: wrap;
+  }
+
+    nav[aria-label="Main"] {
+    font-size: 18px;
+    max-width: 100%;
+    display: flex;
+  }
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    
+  }
+  .nav-links {
+    justify-content: center;
+    text-align: center;
+    margin-top: 12px;
+  }
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -781,6 +813,14 @@ img {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+    .playbook-grid {
+    display: block;
+  }
+
+  .card {
+    margin: 12px 0;
+  }
 }
 
 @media (max-width: 480px) {
@@ -799,4 +839,35 @@ img {
   .footer-grid {
     grid-template-columns: 1fr;
   }
+  .container  {
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav[aria-label="Main"] {
+    font-size: 18px;
+    max-width: 100%;
+    display: flex;
+  }
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .nav-links {
+    justify-content: center;
+    text-align: center;
+    margin-top: 12px;
+  }
+  .hero-media {
+    width: 100%;
+  }
+
+  .playbook-grid {
+    display: block;
+  }
+
+  .card {
+    margin: 12px 0;
+  }
+
 }
