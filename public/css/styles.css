@@ -755,6 +755,7 @@ img {
   padding-top: 24px;
 }
 
+/* Smaller monitor */
 @media (max-width: 980px) {
   .hero-inner {
     display: flex;
@@ -766,6 +767,8 @@ img {
     margin-bottom: 10px;
   }
 }
+
+/* Tablet */
 
 @media (max-width: 768px) {
   h1 {
@@ -808,11 +811,15 @@ img {
 
 }
 
+/*Smaller Tablet*/
+
 @media (max-width: 750px) {
   .site-header--home .nav-links {
     flex-wrap: wrap;
   }
 }
+
+/*Phone*/
 
 @media (max-width: 480px) {
   h1 {
