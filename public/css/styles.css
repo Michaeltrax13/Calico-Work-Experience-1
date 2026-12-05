@@ -833,10 +833,6 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
-    .playbook-grid {
-    display: block;
-  }
-
   .card {
     margin: 12px 0;
   } 
@@ -880,11 +876,7 @@ img {
   .hero-media {
     width: 100%;
   }
-
-  .playbook-grid {
-    display: block;
-  }
-
+  
   .card {
     margin: 12px 0;
   } 
