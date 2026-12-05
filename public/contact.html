@@ -46,6 +46,20 @@
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required></textarea>
 
+              <!--Honeypot field hidden from humans-->
+          <div class="hp__field" aria-hidden="true">
+            <label for="website">Websites</label>
+            <input 
+            type="text"
+            id="website"
+            name="website"
+            tabindex="-1"
+            autocomplete="off"
+            />
+          </div>
+
+          <input type="hidden" name="startedAt" id="startedAt" />
+
           <button class="btn" type="submit">Send message</button>
           <p class="form-status" id="form-status" role="status"></p>
         </form>

@@ -19,6 +19,16 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   margin: 0;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -140,8 +150,7 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 12px 32px;
-  padding-top: 18px;
-  padding-bottom: 18px;
+  min-height: 82px;
 }
 
 .logo {
@@ -184,7 +193,7 @@ img {
 
 .site-header--home {
   background: var(--ink);
-  border-bottom: 0;
+  border-bottom-color: rgba(255, 255, 255, 0.12);
 }
 
 .site-header--home .logo,
@@ -641,6 +650,10 @@ img {
   margin-bottom: 6px;
 }
 
+.hp__field {
+  display: none;
+}
+
 .contact-form input,
 .contact-form textarea {
   display: block;
@@ -746,6 +759,21 @@ img {
   padding-top: 24px;
 }
 
+/* Smaller monitor */
+@media (max-width: 980px) {
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .site-header--home .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+}
+
+/* Tablet */
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -781,7 +809,21 @@ img {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+  .playbook-grid {
+    grid-template-columns: 1fr;
+  }  
+
 }
+
+/*Smaller Tablet*/
+
+@media (max-width: 750px) {
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+  }
+}
+
+/*Phone*/
 
 @media (max-width: 480px) {
   h1 {
@@ -798,5 +840,10 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+  
+  html {
+    overflow-x: clip;
+    max-width: 100%;  
   }
 }
