@@ -650,6 +650,10 @@ img {
   margin-bottom: 6px;
 }
 
+.hp__field {
+  display: none;
+}
+
 .contact-form input,
 .contact-form textarea {
   display: block;
